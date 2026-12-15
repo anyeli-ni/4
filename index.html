@@ -74,11 +74,7 @@
           <div class="field full"><label for="deseos">Menciona tres cosas que te gustaría recibir</label><textarea id="deseos" name="deseos" rows="3" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea></div>
           <div class="field full"><label for="noDeseados">¿Qué cosas no te gustaría recibir?</label><textarea id="noDeseados" name="noDeseados" rows="2" placeholder="Ej. Tazas, perfumes..."></textarea></div>
         </div>
-        <div class="field pin-field">
-          <label for="pin">Crea una clave personal de 4 a 8 dígitos <span class="required">*</span></label>
-          <input id="pin" name="pin" inputmode="numeric" pattern="[0-9]{4,8}" minlength="4" maxlength="8" required placeholder="Ej. 2580">
-          <small>Te servirá para actualizar tu ficha después. No la compartas con otras personas.</small>
-        </div>
+      
         <button class="primary-btn" type="submit">Guardar mi ficha <span>🎁</span></button>
         <p id="formMessage" class="message" role="status"></p>
       </form>
@@ -94,10 +90,7 @@
         </div>
       </div>
       <div id="loginBox">
-        <div class="field">
-          <label for="adminPassword">Contraseña de administradora</label>
-          <input id="adminPassword" type="password" autocomplete="current-password" placeholder="Escribe tu contraseña">
-        </div>
+
         <button id="loginBtn" class="primary-btn" type="button">Ingresar al panel</button>
         <p id="adminMessage" class="message" role="status"></p>
       </div>
