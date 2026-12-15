@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f32">
+  <title>Amigo Secreto 🎄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="lights">✦　✧　✦　✧　✦</div>
+    <p class="eyebrow">UNA TEMPORADA PARA COMPARTIR</p>
+    <h1>Amigo Secreto</h1>
+    <p class="hero-copy">Un pequeño detalle empieza por conocer a quien lo recibirá. 🎁</p>
+    <div class="snow">❄</div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs" aria-label="Secciones">
+      <button class="tab active" data-view="formView">Mi ficha</button>
+      <button class="tab" data-view="adminView">Administración</button>
+    </nav>
+
+    <section id="formView" class="panel">
+      <div class="section-heading">
+        <span class="icon-bubble">🎀</span>
+        <div>
+          <p class="eyebrow green">PARA PARTICIPANTES</p>
+          <h2>Cuéntanos sobre ti</h2>
+          <p class="muted">Completa tus gustos para ayudar a tu amigo secreto a elegir tu regalo ideal.</p>
+        </div>
+      </div>
+      <form id="participantForm">
+        <div class="field">
+          <label for="nombre">Tu nombre <span class="required">*</span></label>
+          <input id="nombre" name="nombre" required maxlength="60" placeholder="Ej. Pepita Pérez">
+          <small>Usa siempre el mismo nombre si luego deseas actualizar tu ficha.</small>
+        </div>
+
+        <h3 class="form-subtitle">🌟 Mis gustos</h3>
+        <div class="form-grid">
+          <div class="field"><label for="signo">Signo zodiacal</label><input id="signo" name="signo" placeholder="Ej. Leo"></div>
+          <div class="field"><label for="comida">Comida favorita</label><input id="comida" name="comida" placeholder="¿Qué comida te encanta?"></div>
+          <div class="field"><label for="postre">Postre o dulce favorito</label><input id="postre" name="postre" placeholder="Ej. Cheesecake"></div>
+          <div class="field"><label for="bebida">Bebida favorita</label><input id="bebida" name="bebida" placeholder="Ej. Frappuccino"></div>
+          <div class="field"><label for="colores">Colores favoritos</label><input id="colores" name="colores" placeholder="Puedes mencionar varios"></div>
+          <div class="field"><label for="musica">Género musical favorito</label><input id="musica" name="musica" placeholder="Ej. Pop, salsa, rock..."></div>
+          <div class="field"><label for="grupo">Grupo o agrupación musical favorita</label><input id="grupo" name="grupo" placeholder="Ej. Morat"></div>
+          <div class="field"><label for="navidad">Personaje navideño favorito</label><input id="navidad" name="navidad" placeholder="Ej. Rodolfo, Santa..."></div>
+          <div class="field"><label for="dibujo">Dibujo animado o personaje favorito</label><input id="dibujo" name="dibujo" placeholder="Ej. Stitch"></div>
+          <div class="field"><label for="animal">Mascota o animal favorito</label><input id="animal" name="animal" placeholder="Ej. Gatos"></div>
+          <div class="field"><label for="aroma">Aroma favorito</label><input id="aroma" name="aroma" placeholder="Ej. Vainilla, lavanda..."></div>
+          <div class="field"><label for="pasatiempo">Pasatiempo favorito</label><input id="pasatiempo" name="pasatiempo" placeholder="¿Qué te gusta hacer?"></div>
+          <div class="field full"><label for="equipo">Equipo deportivo favorito (si tienes alguno)</label><input id="equipo" name="equipo" placeholder="Puedes dejarlo en blanco si no tienes"></div>
+        </div>
+
+        <h3 class="form-subtitle">🎁 Pistas para mi amigo secreto</h3>
+        <div class="form-grid">
+          <div class="field"><label for="coleccionas">¿Qué cosas coleccionas?</label><textarea id="coleccionas" name="coleccionas" rows="2" placeholder="Cuéntanos..."></textarea></div>
+          <div class="field"><label for="accesorios">¿Qué tipo de accesorios te gustan?</label><textarea id="accesorios" name="accesorios" rows="2" placeholder="Ej. Aretes, gorras, bolsos..."></textarea></div>
+          <div class="field full">
+            <label>¿Prefieres regalos útiles, decorativos o sentimentales?</label>
+            <div class="choice-row">
+              <label class="choice"><input type="checkbox" name="tipoRegalo" value="Útiles"> Útiles</label>
+              <label class="choice"><input type="checkbox" name="tipoRegalo" value="Decorativos"> Decorativos</label>
+              <label class="choice"><input type="checkbox" name="tipoRegalo" value="Sentimentales"> Sentimentales</label>
+              <label class="choice"><input type="checkbox" name="tipoRegalo" value="Cualquiera"> ¡Cualquiera!</label>
+            </div>
+          </div>
+          <div class="field full"><label for="deseos">Menciona tres cosas que te gustaría recibir</label><textarea id="deseos" name="deseos" rows="3" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea></div>
+          <div class="field full"><label for="noDeseados">¿Qué cosas no te gustaría recibir?</label><textarea id="noDeseados" name="noDeseados" rows="2" placeholder="Ej. Tazas, perfumes..."></textarea></div>
+        </div>
+        <div class="field pin-field">
+          <label for="pin">Crea una clave personal de 4 a 8 dígitos <span class="required">*</span></label>
+          <input id="pin" name="pin" inputmode="numeric" pattern="[0-9]{4,8}" minlength="4" maxlength="8" required placeholder="Ej. 2580">
+          <small>Te servirá para actualizar tu ficha después. No la compartas con otras personas.</small>
+        </div>
+        <button class="primary-btn" type="submit">Guardar mi ficha <span>🎁</span></button>
+        <p id="formMessage" class="message" role="status"></p>
+      </form>
+    </section>
+
+    <section id="adminView" class="panel hidden">
+      <div class="section-heading">
+        <span class="icon-bubble">🔐</span>
+        <div>
+          <p class="eyebrow green">SOLO ORGANIZADORA</p>
+          <h2>Panel de consulta</h2>
+          <p class="muted">Ingresa tu contraseña para consultar las fichas de las participantes.</p>
+        </div>
+      </div>
+      <div id="loginBox">
+        <div class="field">
+          <label for="adminPassword">Contraseña de administradora</label>
+          <input id="adminPassword" type="password" autocomplete="current-password" placeholder="Escribe tu contraseña">
+        </div>
+        <button id="loginBtn" class="primary-btn" type="button">Ingresar al panel</button>
+        <p id="adminMessage" class="message" role="status"></p>
+      </div>
+      <div id="dashboard" class="hidden">
+        <div class="dashboard-top">
+          <div><h3>Participantes</h3><p class="muted" id="participantCount">Cargando...</p></div>
+          <button id="refreshBtn" class="secondary-btn" type="button">Actualizar ↻</button>
+        </div>
+        <div class="field">
+          <label for="searchName">Buscar participante</label>
+          <input id="searchName" placeholder="Escribe un nombre...">
+        </div>
+        <div id="participantList" class="participant-list"></div>
+        <div id="answerCard" class="answer-card hidden">
+          <div class="answer-head">
+            <div><p class="eyebrow green">FICHA DE PREFERENCIAS</p><h3 id="answerName"></h3></div>
+            <button id="closeAnswer" class="icon-btn" aria-label="Cerrar ficha">✕</button>
+          </div>
+          <div id="answers" class="answers-grid"></div>
+        </div>
+        <button id="logoutBtn" class="text-btn" type="button">Cerrar sesión</button>
+      </div>
+    </section>
+    <footer>Hecho con cariño y espíritu navideño <span>♥</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
